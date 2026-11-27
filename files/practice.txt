@@ -1,0 +1,4 @@
+Hi everyone ready start learning .Net core C#
+Using .Net core C#
+We are learning file i/o
+I like programming in .Net core C#
